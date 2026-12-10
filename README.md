@@ -1,49 +1,40 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Parth%20Bijpuriya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineering%20%E2%80%A2%20GenAI%20%E2%80%A2%20RAG%20%E2%80%A2%20Speech%20AI&descAlignY=58&descSize=18" width="100%" alt="Parth Bijpuriya — AI engineering, RAG, and speech AI"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Parth%20Bijpuriya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineering%20%E2%80%A2%20RAG%20%E2%80%A2%20Speech%20AI%20%E2%80%A2%20LLM%20Fine-tuning&descAlignY=58&descSize=18" width="100%" alt="Parth Bijpuriya — AI engineering, RAG, speech AI and LLM fine-tuning"/>
 
-**Software Engineer · Business AI · Building practical AI applications**
+**Software Engineer, Business AI at LTIMindtree**
 
-[GitHub](https://github.com/parth656) · [Hugging Face](https://huggingface.co/parthbijpuriya) · [NeuroSpeech demo](https://huggingface.co/spaces/parthbijpuriya/neurospeech)
+[LinkedIn](https://www.linkedin.com/in/parth-bijpuriya-821786228/) · [Hugging Face](https://huggingface.co/parthbijpuriya) · [NeuroSpeech demo](https://huggingface.co/spaces/parthbijpuriya/neurospeech)
 
 </div>
 
 ## About
 
-I build AI applications across retrieval-augmented generation, LLM workflows, speech technology, computer vision, and machine-learning deployment. My focus is on practical systems that can be tested, documented, and used—not only model experiments.
+I build AI applications: retrieval-augmented generation, LLM workflows, speech practice tools, computer vision and ML deployment. I also fine-tune small open models. Top 4% in Google Kickstart 2022; 380+ competitive-programming problems solved.
 
 ## Featured projects
 
-| Project | What it demonstrates | Links |
+| Project | What it does | Links |
 |---|---|---|
-| **NeuroSpeech** | Speech practice with Whisper transcription, IPA feedback, pause/speech-rate analysis, and session history | [Code](https://github.com/parth656/neurospeech) · [Demo](https://huggingface.co/spaces/parthbijpuriya/neurospeech) |
-| **Misarticulation Coach** | Phoneme-level comparison and alignment for articulation practice | [Code](https://github.com/parth656/misarticulation-coach) |
-| **SpeechFix** | Speech practice workflow with phoneme-level feedback | [Code](https://github.com/parth656/speech) |
-| **QuanTrip AI** | LLM-assisted travel planning and structured itineraries | [Code](https://github.com/parth656/QuanTrip) |
-| **LTM-RAG** | Document ingestion, embeddings, vector retrieval, and LLM question answering | [Code](https://github.com/parth656/LTM-RAG) |
-| **RAGHAVA Bot** | Hybrid retrieval and question-answering workflow | [Code](https://github.com/parth656/RAGHAVA-BOT-Q-A) |
-| **MarketPulse AI** | Interactive frontend showcasing ML, computer vision, forecasting, and NLP model demos | [Frontend](https://github.com/parth656/MarketPulse-AI-Frontend) |
-| **Emotion Detection** | Facial emotion recognition using computer vision and deep learning | [Code](https://github.com/parth656/emotion_detect) |
+| **NeuroSpeech Coach** | Speech-practice app: Faster-Whisper transcription, word-by-word alignment against a reference passage, and new practice passages built from the words that needed work. Runs without any LLM or API key. 12 unit tests. Related versions: [SpeechFix](https://github.com/parth656/speech) (phoneme-level scoring) and [NeuroSpeech + Supabase](https://github.com/parth656/neuroospeech) (auth, row-level security, Edge Functions). | [Code](https://github.com/parth656/speechh) · [Demo (first version)](https://huggingface.co/spaces/parthbijpuriya/neurospeech) |
+| **SpeakEasy India** | Hackathon project: browser voice practice for Indian English and Hindi speakers, with a small FastAPI coach server calling a Hugging Face model. JS and Python tests, CI, Docker Compose. | [Code](https://github.com/parth656/Speechapp) |
+| **RAGHAVA Bot** | Flask chatbot over PDF, DOCX, TXT and JSON files. Dense retrieval with Chroma and MiniLM embeddings, answers from Gemini, plus tools that create PDF or text files and send email. The code also implements four chunking strategies, a TF-IDF retriever and a similarity graph for experiments. | [Code](https://github.com/parth656/RAGHAVA-BOT-Q-A) |
+| **LTM-RAG** | Minimal RAG pipeline: documents, recursive splitting, Hugging Face embeddings, Chroma, Gemini answers. | [Code](https://github.com/parth656/LTM-RAG) |
+| **QuanTrip** | Team project, travel-planning API. My part: the LangGraph workflow (routing, follow-up questions, search, budget, itinerary and group planning) and its tools. pratikbandpatte built the Gemini + Chroma RAG pipeline and the first API. | [Code](https://github.com/parth656/QuanTrip) |
+| **MarketPulse AI** | FastAPI app with 14 endpoints showing ML techniques on a retail theme: churn prediction, ARIMA/SARIMA/LSTM forecasting, DistilBERT sentiment, image classification, YOLO detection, a Gemini RAG chatbot and LangChain/LangGraph agents. | [Backend](https://github.com/parth656/Incremental-main) · [Frontend](https://github.com/parth656/MarketPulse-AI-Frontend) |
+
+## Open models
+
+Qwen fine-tuned with Unsloth and TRL, published on Hugging Face: [Qwen2.5-1.5B](https://huggingface.co/parthbijpuriya/qwen2.5-finetuned-merged), [Qwen2.5-7B](https://huggingface.co/parthbijpuriya/qwen2.5-7b-finetuned-v2) and [Qwen3-4B](https://huggingface.co/parthbijpuriya/qwen3-4b-finetuned-v1).
 
 ## Skills and tools
 
 - **Languages:** Python, JavaScript, TypeScript, SQL
 - **ML / deep learning:** scikit-learn, TensorFlow, PyTorch, OpenCV
-- **LLM applications:** LangChain, LangGraph, embeddings, vector databases, RAG
-- **Application development:** FastAPI, Flask, Streamlit
-- **Engineering:** Git, Linux, Docker, testing, API integration
-
-Technologies listed here reflect areas represented in my projects; project READMEs should be used to verify which tools each project actually uses.
-
-## What makes a project portfolio-ready?
-
-I aim to include reproducible setup instructions, sample inputs and outputs, tests, evaluation results, architecture diagrams, deployment details, and honest limitations. AI outputs can be wrong, so I prioritize validation and clear user expectations.
+- **LLM applications:** LangChain, LangGraph, Hugging Face, Ollama, embeddings, Chroma, RAG, fine-tuning with Unsloth
+- **Application development:** FastAPI, Flask, Streamlit, Supabase
+- **Engineering:** Git, Linux, Docker, GitHub Actions, testing
 
 ## Contact
 
-- GitHub: [@parth656](https://github.com/parth656)
-- Hugging Face: [parthbijpuriya](https://huggingface.co/parthbijpuriya)
-
----
-
-*This profile highlights selected projects. Check each repository's README for current implementation status, setup requirements, and known limitations.*
+[LinkedIn](https://www.linkedin.com/in/parth-bijpuriya-821786228/) · [GitHub](https://github.com/parth656) · [Hugging Face](https://huggingface.co/parthbijpuriya)
